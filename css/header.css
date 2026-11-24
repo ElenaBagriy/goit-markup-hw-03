@@ -1,3 +1,21 @@
+.page-header {
+  border-bottom: 1px solid var(--accent-subtle-color);
+}
+
+.container-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.left-header-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 76px;
+}
+
 .logo {
   font-family: "Raleway", sans-serif;
   font-weight: 700;
@@ -13,6 +31,13 @@
 
 .logo-part {
   color: var(--brand-default-color);
+}
+
+.nav-list,
+.contacts-list {
+  display: flex;
+  gap: 40px;
+  align-items: center;
 }
 
 .nav-link {

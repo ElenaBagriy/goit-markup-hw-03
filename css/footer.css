@@ -1,5 +1,11 @@
 .footer {
   background-color: var(--contrast-high-color);
+  padding: 100px 0;
+}
+
+.left-footer-wrapper {
+  width: 264px;
+  max-width: 264px;
 }
 
 .footer-logo {
@@ -8,4 +14,5 @@
 
 .footer-text {
   color: var(--surface-default-color);
+  margin-top: 16px;
 }
