@@ -6,8 +6,6 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 24px;
-  padding-bottom: 24px;
 }
 
 .left-header-wrapper {
@@ -41,6 +39,8 @@
 }
 
 .nav-link {
+  display: block;
+  padding: 24px 0;
   font-weight: 500;
   color: var(--contrast-high-color);
 }
@@ -51,6 +51,8 @@
 
 .contacts-link {
   color: var(--text-primary-color);
+  display: block;
+  padding: 24px 0;
 }
 
 .nav-link:hover,
