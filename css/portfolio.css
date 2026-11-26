@@ -16,7 +16,6 @@
 }
 
 .portfolio-item {
-  min-width: 288px;
   max-width: 360px;
   flex-basis: calc((100% - 48px) / 3);
 }
